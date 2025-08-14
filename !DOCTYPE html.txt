@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whoop Japan Store</title>
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    .header {
+        color: #d83b3b;
+        font-weight: bold;
+        margin-top: 20px;
+    }
+    .title {
+        font-size: 20px;
+        margin: 15px 0;
+    }
+    .highlight {
+        color: #149C3A; /* 초록색 변경 */
+        font-weight: bold;
+        font-size: 20px;
+    }
+    .name {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .info {
+        font-size: 14px;
+        margin: 10px 0;
+    }
+    .warning {
+        font-size: 12px;
+        color: gray;
+        margin: 10px;
+    }
+    .button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 15px 40px;
+        border-radius: 8px;
+        font-size: 20px;
+        color: white;
+        background-color: #CE9E99; /* 버튼 색 변경 */
+        cursor: pointer;
+        border: none;
+    }
+    .button.used {
+        background-color: #999;
+        cursor: default;
+    }
+    .link {
+        color: #3f83f8;
+        margin-top: 15px;
+        display: block;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<p class="header">Whoop Japan Store</p>
+<p class="title">当選内容</p>
+<p class="highlight">個別フォトカードお渡し会【INTAK】に当選！</p>
+<p class="name">황 유림 様</p>
+<p class="info">イベント：[P1Harmony] 8/17(日)1部オフライン特典会<br>応募コード：447716417</p>
+<p class="warning">※集合時間に遅れると当選無効となります。</p>
+<p class="warning">このボタンはスタッフ専用です。<br>ご購入者の方は押さないでください。<br>This button is for staff use only.<br>Ticket purchasers: Please do not press.</p>
+
+<button class="button" id="useBtn">✓ 使用する</button>
+
+<a href="#" class="link">抽選結果一覧に戻る</a>
+
+<script>
+    document.getElementById("useBtn").addEventListener("click", function(){
+        this.classList.add("used");
+        this.textContent = "✓ 使用済み";
+    });
+</script>
+
+</body>
+</html>
